@@ -545,6 +545,39 @@ footer {
     transition-duration: .01ms !important;
   }
 }
+  
+/* ACHE.LOL — INTERACTIVE EFFECTS */
+
+button, a {
+  transition: all 0.25s ease;
+}
+
+button:hover, a:hover {
+  transform: translateY(-3px);
+  filter: brightness(1.25);
+}
+
+button:active, a:active {
+  transform: scale(0.97);
+}
+
+.profile-card, .music-player, .panel {
+  transition: border-color 0.3s ease,
+              box-shadow 0.3s ease,
+              transform 0.3s ease;
+}
+
+.profile-card:hover,
+.music-player:hover,
+.panel:hover {
+  box-shadow: 0 0 22px rgba(255,255,255,0.09);
+}
+
+::selection {
+  background: #777;
+  color: white;
+}
+
 </style>
 </head>
 
